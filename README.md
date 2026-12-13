@@ -2778,6 +2778,8 @@ Papers in each category are grouped by year in collapsible blocks, newest first 
 
 - Forgetless: Rust library that fits large inputs (text, code, PDFs, images) into an LLM token budget by chunking, deduplicating and scoring content with local embeddings and an optional local model, then keeping the highest-priority chunks [[Code]](https://github.com/pzzaworks/forgetless) [[crates.io]](https://crates.io/crates/forgetless) [![Stars](https://img.shields.io/github/stars/pzzaworks/forgetless?style=social)](https://github.com/pzzaworks/forgetless)
 
+- KVBytePack: Zero-dependency Python SDK, CLI, local dev proxy, and GitHub Action that pinpoints the exact byte offset where LLM prompt prefixes diverge and deterministically fixes prompt-cache breaks (moving timestamps, volatile IDs, unstable tool ordering, missing Anthropic `cache_control` markers) [[Code]](https://github.com/mynotwo/kvbytepack) [![Stars](https://img.shields.io/github/stars/mynotwo/kvbytepack?style=social)](https://github.com/mynotwo/kvbytepack)
+
 ### Training and Fine-Tuning
 
 - Unsloth: Faster and more memory-efficient LLM fine-tuning with 4-bit quantization and custom kernels [[Code]](https://github.com/unslothai/unsloth) [![Stars](https://img.shields.io/github/stars/unslothai/unsloth?style=social)](https://github.com/unslothai/unsloth)
